@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "description": "Development of a Simple Calculator in JavaScript.",
   "type": "module",
-  "main": "main.js",
+  "main": "main.ts",
   "scripts": {
-    "start": "node main.js",
+    "start": "node main.ts",
     "watch": "node --watch main.js"
   },
   "devDependencies": {
