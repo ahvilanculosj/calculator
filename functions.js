@@ -1,19 +1,10 @@
-// ===== Estado da calculadora =====
-export let entrada = "";
+// Apagar tudo
+export const apagarTudo = (entrada) => entrada = "0"
 
 // Apagar último dígito
-export function apagarUltimo() {
-  entrada = entrada.slice(0, -1);
-  return entrada;
-}
+export const apagarUltimo = (entrada) => Math.trunc(entrada/10)
 
-// Apagar tudo
-export function apagarTudo() {
-  entrada = "";
-  return entrada;
-}
-
-// ===== Operações básicas =====
+// Operações
 export const somar = (a, b) => a + b;
 export const subtrair = (a, b) => a - b;
 export const multiplicar = (a, b) => a * b;
