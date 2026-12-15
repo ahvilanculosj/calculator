@@ -8,16 +8,18 @@ import {
   percentagem,
 } from "./functions.js";
 
+import { a, b, c, number } from "./data.js";
+
 console.log("==========================");
 console.log("========= Testes =========");
 console.log("==========================");
-console.log("Soma:", somar(5, 3));
-console.log("Subtração:", subtrair(10, 4));
-console.log("Multiplicação:", multiplicar(6, 7));
-console.log("Divisão:", dividir(20, 4));
-console.log("Divisão por zero:", dividir(10, 0));
-console.log("Percentagem (10% de 200):", percentagem(200, 10));
-console.log("Apagar Tudo: ", apagarTudo(787898));
-console.log("Apagar Ultimo:", apagarUltimo(test));
+console.log("Soma:", somar(a, b));
+console.log("Subtração:", subtrair(a, b));
+console.log("Multiplicação:", multiplicar(a, b));
+console.log("Divisão:", dividir(a, b));
+console.log("Divisão por zero:", dividir(a, c));
+console.log("Percentagem (10% de 200):", percentagem(a, b));
+console.log("Apagar Tudo: ", apagarTudo(number));
+console.log("Apagar Ultimo:", apagarUltimo(number));
 console.log("==========================");
 console.log("==========================");
