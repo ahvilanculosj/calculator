@@ -1,0 +1,11 @@
+{
+  "name": "Calculator",
+  "version": "1.0.0",
+  "description": "Development of a Simple Calculator in JavaScript.",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js",
+    "watch": "node --watch main.js"
+  }
+}
